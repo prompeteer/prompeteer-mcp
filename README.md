@@ -1,5 +1,7 @@
 # Prompeteer MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-prompeteer-prompeteer-mcp-62d5afed/badge.svg)](https://www.tensorblock.co/mcp/servers/github-prompeteer-prompeteer-mcp-62d5afed)
+
 Contextual prompts and agent skills for 140+ AI platforms.
 
 Prompeteer generates contextual prompts and agent skills tuned to the model you are actually using, across 140+ AI platforms and 129 languages. Every prompt gets a 16-dimension Prompt Score, and skills get a Skill Score. Saved prompts live in PromptDrive and roam across platforms. Free to start.
